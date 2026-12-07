@@ -2,7 +2,7 @@
    1) Laisser EMPREINTE vide, ouvrir le site, taper le code voulu : une empreinte s'affiche.
    2) La coller entre les apostrophes ci-dessous. Ne jamais écrire le code lui-même ici. */
 (function () {
-  var EMPREINTE = '';
+  var EMPREINTE = '72b29f0e9b416f5c8be5209e0d1975b69fbdeaa72743d32086c4d20f57ace1e4';
 
   var OUVERT = 'verrou-fixe-ouvert';
   if (EMPREINTE && sessionStorage.getItem(OUVERT) === EMPREINTE) return;
